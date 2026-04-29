@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ["jdk17"]
+
+[phases.build]
+cmds = ["gradle build -x test"]
+
+[start]
+cmd = "java -jar build/libs/praise-backend-0.0.1-SNAPSHOT.jar"
